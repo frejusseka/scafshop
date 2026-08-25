@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "nom": "T-shirt classique",
+    "description": "T-shirt confortable en coton, idéal pour un usage quotidien.",
+    "prix": 5000,
+    "categorie": "Vêtements",
+    "image": "assets/images/tshirt.jpg"
+  },
+  {
+    "id": 2,
+    "nom": "Jean slim",
+    "description": "Jean slim moderne et confortable, facile à porter au quotidien.",
+    "prix": 12000,
+    "categorie": "Vêtements",
+    "image": "assets/images/jean.jpg"
+  },
+  {
+    "id": 3,
+    "nom": "Casquette urbaine",
+    "description": "Casquette légère avec un style urbain et décontracté.",
+    "prix": 8000,
+    "categorie": "Accessoires",
+    "image": "assets/images/casquette.jpg"
+  },
+  {
+    "id": 4,
+    "nom": "Sac à dos",
+    "description": "Sac à dos pratique avec plusieurs compartiments pour vos affaires.",
+    "prix": 16000,
+    "categorie": "Accessoires",
+    "image": "assets/images/sac.jpg"
+  },
+  {
+    "id": 5,
+    "nom": "Baskets sport",
+    "description": "Baskets légères conçues pour le confort et les activités quotidiennes.",
+    "prix": 25000,
+    "categorie": "Chaussures",
+    "image": "assets/images/baskets.jpg"
+  },
+  {
+    "id": 6,
+    "nom": "Montre élégante",
+    "description": "Montre au design élégant pouvant accompagner une tenue quotidienne ou habillée.",
+    "prix": 40000,
+    "categorie": "Accessoires",
+    "image": "assets/images/montre.jpg"
+  }
+]
