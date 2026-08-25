@@ -6,9 +6,9 @@ class ProfilFournisseur extends Notifier<Utilisateur> {
   @override
   Utilisateur build() {
     return const Utilisateur(
-      nom: 'Utilisateur Scafshop',
+      nom: 'SCAFblack',
       email: 'utilisateur@scafshop.com',
-      telephone: '+225 00 00 00 00 00',
+      telephone: '+225 01 02 03 45 67',
     );
   }
 

@@ -13,8 +13,8 @@ class StockageService {
   final SharedPreferencesAsync? _preferences;
 
   StockageService({
-    SharedPreferencesAsync? preferences,
-  }) : _preferences = preferences;
+     this._preferences,
+  }); 
 
   factory StockageService.reel() {
     return StockageService(

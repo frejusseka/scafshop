@@ -73,6 +73,9 @@ class CarteProduit extends ConsumerWidget {
                           estFavori
                               ? Icons.favorite
                               : Icons.favorite_border,
+                          color: estFavori
+                              ? Colors.red
+                              : Colors.grey,    
                         ),
                       ),
                     ),

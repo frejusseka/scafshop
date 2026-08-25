@@ -3,7 +3,7 @@
     "id": 1,
     "nom": "T-shirt classique",
     "description": "T-shirt confortable en coton, idéal pour un usage quotidien.",
-    "prix": 5000,
+    "prix": 12.36,
     "categorie": "Vêtements",
     "image": "assets/images/tshirt.jpg"
   },
@@ -11,7 +11,7 @@
     "id": 2,
     "nom": "Jean slim",
     "description": "Jean slim moderne et confortable, facile à porter au quotidien.",
-    "prix": 12000,
+    "prix": 37,
     "categorie": "Vêtements",
     "image": "assets/images/jean.jpg"
   },
@@ -19,7 +19,7 @@
     "id": 3,
     "nom": "Casquette urbaine",
     "description": "Casquette légère avec un style urbain et décontracté.",
-    "prix": 8000,
+    "prix": 8.50,
     "categorie": "Accessoires",
     "image": "assets/images/casquette.jpg"
   },
@@ -27,7 +27,7 @@
     "id": 4,
     "nom": "Sac à dos",
     "description": "Sac à dos pratique avec plusieurs compartiments pour vos affaires.",
-    "prix": 16000,
+    "prix": 22.22,
     "categorie": "Accessoires",
     "image": "assets/images/sac.jpg"
   },
@@ -35,7 +35,7 @@
     "id": 5,
     "nom": "Baskets sport",
     "description": "Baskets légères conçues pour le confort et les activités quotidiennes.",
-    "prix": 25000,
+    "prix": 46,
     "categorie": "Chaussures",
     "image": "assets/images/baskets.jpg"
   },
@@ -43,8 +43,128 @@
     "id": 6,
     "nom": "Montre élégante",
     "description": "Montre au design élégant pouvant accompagner une tenue quotidienne ou habillée.",
-    "prix": 40000,
+    "prix": 150,
     "categorie": "Accessoires",
     "image": "assets/images/montre.jpg"
-  }
+  },
+  {
+  "id": 7,
+  "nom": "Baskets",
+  "description": "Baskets légères adaptées au sport et aux sorties",
+  "prix": 40.0,
+  "categorie": "Chaussures",
+  "image": "assets/images/baskets_simple.jpg"
+},
+{
+  "id": 8,
+  "nom": "Chaussures classiques en cuir",
+  "description": "Chaussures élégantes en cuir synthétique",
+  "prix": 55.0,
+  "categorie": "Chaussures",
+  "image": "assets/images/chaussures_classiques.jpg"
+},
+{
+  "id": 9,
+  "nom": "Sandales",
+  "description": "Sandales légères et confortables",
+  "prix": 22.0,
+  "categorie": "Chaussures",
+  "image": "assets/images/sandales.jpg"
+},
+{
+  "id": 10,
+  "nom": "Baskets montantes",
+  "description": "Baskets montantes au style urbain",
+  "prix": 48.0,
+  "categorie": "Chaussures",
+  "image": "assets/images/baskets_montantes.jpg"
+},
+{
+  "id": 11,
+  "nom": "Smartphone X",
+  "description": "Smartphone moderne avec écran haute résolution",
+  "prix": 680.0,
+  "categorie": "Électronique",
+  "image": "assets/images/smartphone.jpg"
+},
+{
+  "id": 12,
+  "nom": "Casque Bluetooth",
+  "description": "Casque sans fil avec réduction de bruit",
+  "prix": 65.0,
+  "categorie": "Électronique",
+  "image": "assets/images/casque.jpg"
+},
+{
+  "id": 13,
+  "nom": "Écouteurs sans fil",
+  "description": "Écouteurs Bluetooth compacts avec boîtier de recharge",
+  "prix": 35.0,
+  "categorie": "Électronique",
+  "image": "assets/images/ecouteurs.jpg"
+},
+{
+  "id": 14,
+  "nom": "Montre connectée",
+  "description": "Montre intelligente avec suivi de l'activité quotidienne",
+  "prix": 75.0,
+  "categorie": "Électronique",
+  "image": "assets/images/montre_connectee.jpg"
+},
+{
+  "id": 15,
+  "nom": "Enceinte Bluetooth",
+  "description": "Enceinte portable avec son puissant",
+  "prix": 50.0,
+  "categorie": "Électronique",
+  "image": "assets/images/enceinte.jpg"
+},
+{
+  "id": 16,
+  "nom": "Chargeur rapide",
+  "description": "Chargeur secteur compatible avec de nombreux smartphones",
+  "prix": 15.0,
+  "categorie": "Électronique",
+  "image": "assets/images/chargeur.jpg"
+},
+{
+  "id": 17,
+  "nom": "Lampe de bureau",
+  "description": "Lampe LED moderne pour bureau ou table de chevet",
+  "prix": 25.0,
+  "categorie": "Maison",
+  "image": "assets/images/lampe.jpg"
+},
+{
+  "id": 18,
+  "nom": "Coussin décoratif",
+  "description": "Coussin doux pour décorer votre intérieur",
+  "prix": 12.0,
+  "categorie": "Maison",
+  "image": "assets/images/coussin.jpg"
+},
+{
+  "id": 19,
+  "nom": "Mug en céramique",
+  "description": "Mug élégant en céramique pour boissons chaudes",
+  "prix": 8.0,
+  "categorie": "Maison",
+  "image": "assets/images/mug.jpg"
+},
+{
+  "id": 20,
+  "nom": "Horloge murale",
+  "description": "Horloge murale moderne au design minimaliste",
+  "prix": 30.0,
+  "categorie": "Maison",
+  "image": "assets/images/horloge.jpg"
+},
+{
+  "id": 21,
+  "nom": "Gourde sportive",
+  "description": "Gourde réutilisable légère pour vos activités sportives",
+  "prix": 12.0,
+  "categorie": "Sport",
+  "image": "assets/images/gourde.jpg"
+}
 ]
